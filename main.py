@@ -58,8 +58,8 @@ def load_artifacts():
     models = {
         "Logistic Regression": joblib.load("lr.pkl"),
         "Naive Bayes": joblib.load("Decision.pkl"),      # was Decision Tree
-        "SVM": joblib.load("random.pkl"),                # was Random Forest
-        "Model 2": joblib.load("Boosting.pkl"),          # was Boosting
+        "SVM": joblib.load("Boosting.pkl"),                # was Random Forest
+        
     }
     return tfidf, models
 
